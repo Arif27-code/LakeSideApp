@@ -1,0 +1,12 @@
+{
+  "personeel": {
+    "id": 1,
+    "naam": "Jan de Technicus",
+    "max_fysieke_belasting": 100
+  },
+  "taken": [
+    {"id": 1, "omschrijving": "Controle achtbaan", "belasting": 40},
+    {"id": 2, "omschrijving": "Reparatie draaimolen", "belasting": 60},
+    {"id": 3, "omschrijving": "Lamp vervangen", "belasting": 20}
+  ]
+}

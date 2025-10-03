@@ -1,0 +1,20 @@
+{
+    "personeel": {
+        "id": 1,
+        "naam": "Jan de Technicus",
+        "max_fysieke_belasting": 100
+    },
+    "dagtaken": [
+        {
+            "id": 1,
+            "omschrijving": "Controle achtbaan",
+            "belasting": 40
+        },
+        {
+            "id": 2,
+            "omschrijving": "Reparatie draaimolen",
+            "belasting": 60
+        }
+    ],
+    "totaal_belasting": 100
+}
